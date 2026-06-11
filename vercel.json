@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "functions": {
+    "Api/retiro.js": {
+      "maxDuration": 15
+    },
+    "Api/cron-retiros.js": {
+      "maxDuration": 60
+    }
+  },
+  "buildCommand": "npm ci"
+}
